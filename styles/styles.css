@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin-top: 9%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #EFEFEF;
+}
+
+header img {
+    border-radius: 50%;
+    max-width: 30vw;
+}
+
+h1, h2 {
+    color: #0b2a4a;
+    font-size: 1.5em;
+}
+
+#container {
+    margin-top: 2%;
+}
+
+#container a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}
+
+#container a:hover {
+    background-color: #143d85;
+}
+
+.barra-link {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 12px;
+    background-color: #1c54b5;
+    padding: 20px;
+    margin-top: 8px;
+    width: 25em;
+    border-radius: 25px;
+}
+
+.barra-link img {
+    grid-column: 1;
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.barra-link span {
+    font-size: 22px;
+    flex: 0.9;
+    text-align: center;
+}
+
+.instagram {
+    margin: 1.3em 0;
+}
+
+.tiktok img {
+    border-radius: 28%;
+}
+
+footer {
+    font-size: 15px;
+    padding: 25px;
+}
+
+@media (max-width: 480px) {
+    body {
+        margin-top: 6%;
+    }
+
+    .barra-link {
+        padding: 14px 16px;
+        gap: 8px;
+    }
+
+    .barra-link span {
+        font-size: 18px;
+    }
+
+    .barra-link img {
+        width: 32px;
+        height: 32px;
+    }
+}
